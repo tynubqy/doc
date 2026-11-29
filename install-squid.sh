@@ -93,3 +93,4 @@ pypi.org
 pypi.python.org
 www.cpan.org
 EOF
+systemctl restart squid
