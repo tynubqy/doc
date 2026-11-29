@@ -82,7 +82,6 @@ docker.io
 download.docker.com
 download.fedoraproject.org
 dualstack.osff.map.fastly.net
-fastly.cdn.snapcraft.io
 files.pythonhosted.org
 mirror.centos.org
 mirror01.idc.hinet.net
