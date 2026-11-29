@@ -3,7 +3,7 @@
 # Debian 13 install apt-cacher  
 
 sudo echo 2>/dev/null || { echo "install sudo"; exit 1; }
-sudo apt update;apt upgrade -y
+sudo apt update;
 sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -o Dpkg::Options::="--force-confdef" apt-cacher
 sudo mv /etc/apt-cacher/apt-cacher.conf /etc/apt-cacher/apt-cacher.conf.ori
 
